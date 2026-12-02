@@ -1,0 +1,18 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local helper scripts / OS files
+*.bat
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
